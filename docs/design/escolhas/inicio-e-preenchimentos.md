@@ -88,6 +88,17 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
 - **Decidido (27 nov):** permissões extras de mods por **pedido, item a item (A)** e **desligar o mod na hora (C)**; **pedido de verificação pelo autor (D)** como caminho para o selo, depois.
 - **Degraus de autor (a definir):** o **VIP** (nome provisório; algo como Nitro do Discord ou verificado do Twitter, pago, com várias vantagens e perfil confirmado) é um degrau. **Autor confirmado** exige **mais pré-requisitos por segurança**; verificar identidade é só um dos passos. Pagamento (cartão) fica para mais adiante; verificação de identidade já foi conversada com o copiloto e deve ser **terceirizada**. Tudo espera conta e banco; Jurídico e Backend.
 
+### Autor, VIP e selo (decisões de 27 nov, parte 7)
+
+- **Qualquer pessoa pode fazer e publicar um mod** (sem selo, "não verificado"). Sem trava de quantidade de mods instalados nem de grupos: "mods são mods"; o VIO só **regulariza**.
+- **Três níveis, nomes provisórios:**
+  1. **Mod popular + contato:** se o mod fica muito popular e a equipe consegue chegar à identidade do autor (contato ou VIP), ele pode ganhar **autor verificado**.
+  2. **VIP = conta confirmada** (identidade verificada por serviço terceirizado, pagamento depois): atalho que pula a fase da fama. Não dá o selo sozinho.
+  3. **Selo VERIFICADO:** só quando alguém da **staff** cruzou contato com o criador e confirmou que é a pessoa mesma.
+- **Pré-requisitos do selo de autor:** A identidade verificada · B tempo de conta · C primeiro mod revisado (pensado para o verificado) · D aceite dos termos de autor · **E contato de segurança e F histórico limpo entram depois**.
+- **VIP:** nome provisório, tipo Nitro/verificado; pode haver versão baratinha como apoio, ou ser grátis se o VIO se sustentar sem. O VIO já deve ser bem livre e personalizável; VIP soma **cosméticos** que a comunidade também pode criar (bordas, cor de nome, avatar, skin do VIO). **Badges, selos e troféus** podem ser só de VIP em parte. **Apoio:** selo de quem apoia o VIO, sem poder. **Fora:** limite de mods, de grupos, de tempo ou de gente nas salas (salas como o Discord) e widgets exclusivos (a comunidade faz os melhores).
+- Tudo espera conta, banco e pagamento; Jurídico e Backend.
+
 ## Em aberto
 
 Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer), Perfil, Amigos, Novidades, preparar sala, integrações com Discord, demais telas (Criar/entrar, Porta, Sala, erros, Landing, Download, Instalador, Abertura).
