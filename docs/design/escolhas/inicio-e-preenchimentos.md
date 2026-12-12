@@ -96,8 +96,19 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
   2. **VIP = conta confirmada** (identidade verificada por serviço terceirizado, pagamento depois): atalho que pula a fase da fama. Não dá o selo sozinho.
   3. **Selo VERIFICADO:** só quando alguém da **staff** cruzou contato com o criador e confirmou que é a pessoa mesma.
 - **Pré-requisitos do selo de autor:** A identidade verificada · B tempo de conta · C primeiro mod revisado (pensado para o verificado) · D aceite dos termos de autor · **E contato de segurança e F histórico limpo entram depois**.
-- **VIP:** nome provisório, tipo Nitro/verificado; pode haver versão baratinha como apoio, ou ser grátis se o VIO se sustentar sem. O VIO já deve ser bem livre e personalizável; VIP soma **cosméticos** que a comunidade também pode criar (bordas, cor de nome, avatar, skin do VIO). **Badges, selos e troféus** podem ser só de VIP em parte. **Apoio:** selo de quem apoia o VIO, sem poder. **Fora:** limite de mods, de grupos, de tempo ou de gente nas salas (salas como o Discord) e widgets exclusivos (a comunidade faz os melhores).
+- **VIP:** nome provisório, tipo Nitro/verificado; pode haver versão baratinha como apoio, ou ser grátis se o VIO se sustentar sem. O VIO já deve ser bem livre e personalizável; Bordas, cor de nome, avatar e skin do VIO a comunidade baixa **sem VIP** (correção de 12 dez); o que o VIP dá a mais fica **a definir**. **Badges, selos e troféus** podem ser só de VIP em parte. **Apoio:** selo de quem apoia o VIO, sem poder. **Fora:** limite de mods, de grupos, de tempo ou de gente nas salas (salas como o Discord) e widgets exclusivos (a comunidade faz os melhores).
 - Tudo espera conta, banco e pagamento; Jurídico e Backend.
+
+## Sala (decisões de 12 dez, parte 8)
+
+- **Entrar sozinho:** a sala já tem a **estrutura final**, tudo no lugar certo, sem mudar quando chegam pessoas. Convidar fica num canto; no máximo uma mensagem no foco dizendo que a sala está vazia. Sem espaço reservado para pessoas; se houver, é para **widgets e telas**. Entra direto na sala, **fora da chamada**; entrar na chamada é um clique. Sem teste de mic ao entrar (o teste fica nos Ajustes).
+- **Tela limpa e vazia, elementos bem separados e localizados**, fácil de aprender e de modificar (skins podem mudar o VIO). Lista de coisas boas de ter (não são regras): convidar, espaços para tela e widgets, notificações, opção de layout, tempo da sala, código da sala (pode vir escondido, com mostrar/copiar e opção de manter escondido), ping, ver telas já compartilhadas (não aparece sozinho), tela cheia do canvas, flutuante, entrar na chamada, compartilhar tela, versão, Ajustes, sair, Sobre a sala (pessoas e detalhes avançados).
+- **Ping:** repensar. Hoje mostra ping com todas as pessoas e com o servidor e confunde; o diagnóstico/Sobre a sala também precisa melhorar.
+- **Chegar e sair:** aviso no **topo** da tela, testar também em tela cheia; **som suave** ligado por padrão.
+- **Transmissão:** a tela **não** entra sozinha; a pessoa escolhe se assiste e se fica em foco. As pessoas não ficam sempre à mostra: vão num widget de pessoas e/ou em Sobre a sala. Sem transmissão, a sala mostra um **widget ou um espaço vazio "adicionar widget"**, como hoje (o VIO não é só tela).
+- **Reações:** não haverá. Por cima da tela só **notificações** e uma **versão simplificada do pedido de um widget** (ex.: votação aberta pelo dono; vota sem sair da tela cheia ou do foco único), que some logo depois da ação principal.
+- **Momento mais bonito:** a sala não chama atenção; o que deve encantar são os **widgets do VIO**: interativos, bonitos, com resposta e estímulo visual, mas simples.
+- **Método:** para ver outras telas, analisar **prints** em vez de só pesquisar texto.
 
 ## Em aberto
 
