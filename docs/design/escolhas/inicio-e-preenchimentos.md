@@ -133,10 +133,27 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
 - **Foto do VIO:** o Ponto nunca é círculo, então a foto e a moldura são **quadrado arredondado**, não o círculo do Discord.
 - **Botão direito na pessoa (referência para a Sala):** volume, silenciar, silenciar efeitos, desativar vídeo, apelido, convidar, desfazer amizade, ignorar, bloquear (vermelho), cargos (caixas marcáveis) e um **bloco vermelho de moderação** (silenciar voz, desconectar, castigar, expulsar, banir), copiar ID. As ações de dono/admin na Sala ainda **não foram decididas**.
 
+### Perfil: respostas de 14 dez (parte 2)
+
+- **Personalização (tudo junto):** (A) a pessoa muda o **estado/bolha de humor** e a **descrição "sobre mim"** (com emojis) **no próprio cartão**; (B) existe também uma **tela de personalização avançada**; (C) o híbrido recomendado; (D) o perfil tem uma **versão só de ver** (cartão), e **no próprio perfil aparece "Editar perfil"** que leva à tela de edição.
+- **Mural (vitrine):** entram **A "quero ver junto"** (inclusive jogos; **falta ver direitos autorais** de capas e nomes: Jurídico), **B "o que eu uso"** (mods e temas) e **D itens em rotação com etiquetas** (ótimo para ocupar pouco espaço). **Widgets do VIO não entram** em "o que eu uso" (os atuais são muito padrão; ninguém quer exibir a Roleta).
+- **Selos e troféus (E):** os **selos aparecem perto do nome**, e a pessoa **escolhe quais exibir**; troféus podem seguir a mesma ideia. Uma categoria **"Galeria"** mostra todos. Cada selo **tem níveis** (ex.: 10 h, 100 h, 1000 h de transmissão) e a pessoa vê **o progresso e o próximo nível**. O **mesmo selo evolui** de nome (ex.: conta nova = "novato"; 5 anos = "ancião"). Nomes finais ficam para depois. **Espera banco e conta; contar horas e uso passa pelo Jurídico (LGPD).**
+- **Privacidade do perfil:** o perfil mostra **só o que a pessoa escolheu**. **Ligados por padrão:** foto, "sobre mim", bolha de humor e nome; qualquer um pode ficar em branco. **Pronomes: campo opcional**, discreto: o perfil só se detalha quando a pessoa o detalha. **Outras opções:** não receber pedidos de amizade; **não mostrar perfil a estranhos (desligado por padrão)**; **sala atual desligada por padrão**; estado **online / offline / ocupado / ausente**; mais as que surgirem. **Aviso na tela:** não colocar nada confidencial ou pessoal.
+- **Sala atual com botão "entrar" para amigos: descartado** (tira privacidade; só estar na lista de amigos não deve dar acesso à sala). Pode voltar **dentro de um grupo** (quem é do grupo vê a sala do grupo), no futuro.
+- **Cartão de amigo:** entra o **menu "…"** (ver perfil completo, convidar, ignorar, bloquear/denunciar, copiar informações). O resto fica como o básico escolhido.
+
+### Aprendizados dos prints do editor de perfil (14 dez; entradas para o Design)
+
+- Esquerda: **placa de identificação** (a faixa que a pessoa tem na lista de pessoas), foto e decoração, **cor da faixa** (seletor de cor com código e cores prontas), **efeitos e molduras**, estilo do nome. Ao passar o mouse na faixa ou na foto aparece um **lápis** que abre um menu pequeno (mudar efeito, moldura, remover).
+- Cada escolha abre uma **janela com grade de miniaturas**, **prévia grande ao vivo**, nome do item e **como foi obtido**, botões "Cancelar / Aplicar". Itens ainda não obtidos têm cadeado. Foto: "Enviar imagem", "Escolher GIF" e **fotos recentes**.
+- Uma barra **"Não se esqueça de salvar suas alterações"** com Redefinir / Salvar aparece ao mexer.
+- **Conexões:** grade de ícones de serviços (Steam, Spotify, GitHub, Twitch, YouTube, X, Reddit…) que aparecem no perfil como link. **Membro desde** aparece no cartão.
+- **Prévia de assinatura:** o Discord deixa "experimentar" os visuais pagos. **Não copiar** (no VIO os visuais são grátis).
+
 ### Comunidade, "o que tenho" (decisão de 14 dez)
 
 - **Misturar tudo:** cada cartão tem **uma chave liga/desliga** direto nele **e** clique para abrir detalhes. Separar por categorias e filtrar é bem-vindo, mas **fica para depois**: Perfil primeiro, Comunidade em seguida.
 
 ## Em aberto
 
-Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (personalização, o que a vitrine/mural guarda, granularidade da privacidade; prints já analisados), Comunidade (categorias e filtro, depois do Perfil), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
+Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (quais selos e níveis, quais visuais existem, conexões, como se define o estado online/ocupado), Comunidade (categorias e filtro, depois do Perfil), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
