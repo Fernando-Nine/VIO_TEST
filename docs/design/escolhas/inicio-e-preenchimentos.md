@@ -154,6 +154,24 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
 
 - **Misturar tudo:** cada cartão tem **uma chave liga/desliga** direto nele **e** clique para abrir detalhes. Separar por categorias e filtrar é bem-vindo, mas **fica para depois**: Perfil primeiro, Comunidade em seguida.
 
+### Aprendizados dos prints de insígnias do Discord (14 dez; entradas para o Design)
+
+- Cada insígnia tem **janela de detalhe**: arte grande, **nome do nível**, **raridade**, data em que foi obtida, **barra de progresso** ("mais 913 horas") e a **escada de níveis** com o que falta para cada um (cadeado nos que faltam). Há uma lista "Disponível para desbloquear".
+- Os **nomes dos níveis têm tema próprio por insígnia** (o tempo de casa do Discord é botânico: semente, broto, arbusto… até primordial, de 1 a 10+ anos). **Não copiar o tema**: o VIO cria os seus.
+- "Personalize suas insígnias": a pessoa **oculta as que não quer mostrar**; menu pequeno em cada uma (ver detalhes, ocultar).
+
+### Perfil: respostas de 14 dez (parte 3)
+
+- **Selos que existem (por ora):** **Tempo de casa, Transmissão, Criador e Apoiador**. Podem surgir outros depois. **Nomes dos níveis: em aberto**; o usuário quer nomes **mais legais que o padrão**, com um tema por selo, **sem copiar** o botânico do Discord (escada de 10 passos, de 1 ano a 10+ anos, no tempo de casa). Espera banco e conta; contar horas/uso passa pelo Jurídico (LGPD).
+- **Faixa do cartão:** cor para todos; **imagem ou GIF só com VIP**.
+- **Moldura da foto:** sempre **quadrado arredondado**. Feitas pela equipe do VIO e **baixáveis na Comunidade**. Quem baixou a moldura a vê; **para todos a verem, é preciso a versão VIP** da moldura. Molduras VIP da loja teriam requisitos, mas **a regra ainda é incerta** (pode ficar só a critério da equipe, ou totalmente grátis). **Foto de perfil: qualquer hora; GIF só para assinante (VIP).**
+- **Cor de destaque:** entra e pode ser grátis, **sem conflitar com os temas** (#368).
+- **Placa na lista de pessoas:** fica para depois, **numa variação própria** (não cópia do Discord); se não der, o básico.
+- **Estilo do nome:** **padrão para todos, por enquanto**. **Nota de segurança:** o nome tem **limite de caracteres** (e aviso na tela).
+- **Fundo do cartão:** textura ou padrão do **próprio VIO por ora**; algo mais complexo depois (provavelmente via **mods**).
+- **Conexões:** **links livres descartados** (link malicioso). **Nenhuma agora**; **confirmar a conta** de verdade é o caminho certo e **espera conta** (Backend, Jurídico e verificação por terceiros). Fica anotado.
+- **Estado (online, ocupado, ausente, offline, invisível):** a pessoa **escolhe à mão**; **offline** com o VIO fechado. **Só o "online" muda sozinho**: vira **ausente** após muito tempo parado e **volta a online** ao interagir. **Ausente, ocupado e invisível ficam como a pessoa pôs**, mesmo com atividade; **offline** só muda ao abrir o VIO. **"Ocupado" é do perfil, não da sala:** não recusa convite nem tem ligação com a Porta (para fechar a sala já existe a opção própria).
+
 ## Em aberto
 
-Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (quais selos e níveis, quais visuais existem, conexões, como se define o estado online/ocupado), Comunidade (categorias e filtro, depois do Perfil), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
+Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (nomes dos níveis dos 4 selos, regra das molduras VIP, placa na lista de pessoas, quais fundos de cartão do VIO, conexões verificadas), Comunidade (categorias e filtro, depois do Perfil), Amigos, Novidades, preparar sala, integrações com Discord, tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
