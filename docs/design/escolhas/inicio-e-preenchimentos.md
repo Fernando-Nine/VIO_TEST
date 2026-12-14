@@ -124,8 +124,19 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
 - **Espera banco/conta** (planejar e desenhar já, com o estado vazio de hoje): **vitrine de 3 espaços**, **troféus e selos**, **amigos e salas recentes**.
 - **Privacidade:** configuração em Ajustes e/ou no próprio perfil; a pessoa escolhe **o que esconder e para quem**.
 - **Perfil de amigo:** **cartão que abre por cima** da tela; não precisa ser tão pequeno.
-- **Ainda a imaginar:** mais opções de personalização e como ficam dispostas. **Aguardando os prints de perfis do Discord** do usuário antes de expandir.
+- **Ainda a imaginar:** mais opções de personalização e como ficam dispostas (ver aprendizados dos prints abaixo e as perguntas em aberto).
+
+### Aprendizados dos prints de perfil do Discord (14 dez; entradas para o Design, não decidem layout)
+
+- **Cartão que abre por cima ao clicar numa pessoa:** faixa de cor ou imagem no alto; foto com indicador de estado e uma **"bolha de humor"** (ícone + frase curta) ao lado; nome, usuário e pronomes; etiqueta pequena; fileira de selos (+N); "amigos em comum"; bloco **"em chamada"** com botão para entrar (no VIO: a sala em que a pessoa está, com "entrar"; espera banco/amigos); cargos com "+"; campo de mensagem (o VIO não tem chat de texto, então não entra); moldura e efeito decorativos. Um menu "…" na faixa: ver perfil completo, compartilhar, convidar, ignorar, bloquear/denunciar (vermelho), copiar informações.
+- **Editor do próprio perfil:** à esquerda o que se pode mudar (selo, foto e decoração, estilo do nome, tema e faixa, efeitos e molduras); no meio um **cartão grande de prévia ao vivo**; à direita uma aba **"Mural"** (Mural / Atividade / Lista de desejos) com "Seus widgets", sugestões, **itens em rotação** (até 5, cada um com etiquetas como "intermediário", "quero jogar", "querendo falar sobre") e "que eu gosto" (até 20). Venda de assinatura no topo: não copiar; no VIO os visuais são grátis.
+- **Foto do VIO:** o Ponto nunca é círculo, então a foto e a moldura são **quadrado arredondado**, não o círculo do Discord.
+- **Botão direito na pessoa (referência para a Sala):** volume, silenciar, silenciar efeitos, desativar vídeo, apelido, convidar, desfazer amizade, ignorar, bloquear (vermelho), cargos (caixas marcáveis) e um **bloco vermelho de moderação** (silenciar voz, desconectar, castigar, expulsar, banir), copiar ID. As ações de dono/admin na Sala ainda **não foram decididas**.
+
+### Comunidade, "o que tenho" (decisão de 14 dez)
+
+- **Misturar tudo:** cada cartão tem **uma chave liga/desliga** direto nele **e** clique para abrir detalhes. Separar por categorias e filtrar é bem-vindo, mas **fica para depois**: Perfil primeiro, Comunidade em seguida.
 
 ## Em aberto
 
-Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (personalização, disposição, granularidade da privacidade; prints do Discord a caminho), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
+Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (personalização, o que a vitrine/mural guarda, granularidade da privacidade; prints já analisados), Comunidade (categorias e filtro, depois do Perfil), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
