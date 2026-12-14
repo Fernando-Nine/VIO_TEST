@@ -110,6 +110,22 @@ Estado: **conversa em andamento** com o usuário (14–26 nov 2026). Marcação 
 - **Momento mais bonito:** a sala não chama atenção; o que deve encantar são os **widgets do VIO**: interativos, bonitos, com resposta e estímulo visual, mas simples.
 - **Método:** para ver outras telas, analisar **prints** em vez de só pesquisar texto.
 
+### Aprendizados dos prints do Discord (14 dez, entradas para o Design; não decidem layout)
+
+- **Ping:** um chip pequeno (ex.: "19 ms") que, ao clicar, abre **um só gráfico** ao longo do tempo, com ping médio, último e perda de pacotes, e uma **explicação em palavras simples** de quando o áudio atrasa. Botões de depuração/enviar registros ficam no fundo. Serve de modelo para trocar o ping atual (por pessoa e servidor) e melhorar "Sobre a sala".
+- **Menu da pessoa (botão direito):** pedir para transmitir, ver perfil, volume da pessoa (controle deslizante), silenciar, desativar vídeo, nota só para mim, apelido, bloquear (em vermelho). Informa o menu de pessoas do VIO e o "ver perfil de outra pessoa".
+- **Opções de exibição** como caixas marcáveis no lugar (grade, mostrar minha câmera, mostrar quem está sem vídeo).
+- **Foco:** um quadro grande e uma fileira de pequenos; em **tela cheia a barra de controle continua** e há "sair da tela cheia". Flutuante, tela cheia e convite têm lugares fixos nos cantos.
+- **Chat como painel lateral** ao lado das pessoas (o VIO não tem chat de texto hoje; só referência).
+
+## Perfil (decisões de 14 dez, parte 9)
+
+- **Entra agora:** **cartão do perfil** (foto, nome, frase curta, selo, editável no lugar), **o que eu instalei** (mods, temas e widgets, em destaque os em uso) e **ver o perfil de outra pessoa**.
+- **Espera banco/conta** (planejar e desenhar já, com o estado vazio de hoje): **vitrine de 3 espaços**, **troféus e selos**, **amigos e salas recentes**.
+- **Privacidade:** configuração em Ajustes e/ou no próprio perfil; a pessoa escolhe **o que esconder e para quem**.
+- **Perfil de amigo:** **cartão que abre por cima** da tela; não precisa ser tão pequeno.
+- **Ainda a imaginar:** mais opções de personalização e como ficam dispostas. **Aguardando os prints de perfis do Discord** do usuário antes de expandir.
+
 ## Em aberto
 
-Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer), Perfil, Amigos, Novidades, preparar sala, integrações com Discord, demais telas (Criar/entrar, Porta, Sala, erros, Landing, Download, Instalador, Abertura).
+Saudações (regras), grade (onde pode aparecer), Comunidade (o que temas/mods podem mexer; sons), Perfil (personalização, disposição, granularidade da privacidade; prints do Discord a caminho), Amigos, Novidades, preparar sala, integrações com Discord, resposta "estou ocupado" e tom da recusa na Porta, redesenho do ping e do diagnóstico, detalhes de layout da Sala (ficam com o Design), demais telas (Comunidade, Ajustes, erros, Landing, Download, Instalador*, Abertura). *Instalador espera a Mídia.
